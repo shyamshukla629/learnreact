@@ -3,7 +3,7 @@ import 'tailwindcss'
 
 
 function Passwordgen() {
-  const[length,setLength]= useState(6)
+  const[length,setLength]= useState(8)
   const[numberAllowed,setNumberAllowed]=useState()
   const[charAllowed,setCharAllowed]=useState(false)
   const[password,setPassword]=useState("")
@@ -14,7 +14,7 @@ function Passwordgen() {
     let str="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
     if(numberAllowed) str+="0123456789"
     if(charAllowed) str+="!@#$%&*"
-    for(let i=1;i<length;i++){
+    for(let i=1;i<=length;i++){
       let char=Math.floor(Math.random()*str.length)
       pass+=str.charAt(char)
     }
@@ -50,7 +50,7 @@ function Passwordgen() {
             />
             <button 
             onClick={CopyPasswordToClipboard}
-          className='outline-none bg-blue-600 text-white'> Copy</button>
+          className='outline-none bg-blue-600 text-white w-20'> Copy</button>
           </div>
           
         
@@ -58,7 +58,7 @@ function Passwordgen() {
           <div className='flex items-center gap-x-1'>
             <input
              type="range"
-             min={6}
+             min={8}
              max={30}
              value={length}
              onChange={(e)=>setLength(e.target.value)}
