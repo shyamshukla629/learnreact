@@ -7,6 +7,7 @@ import User from './component/User'
 import "tailwindcss";
 import Login from './component/Login'
 import Square from './component/Square'
+import Profile from './component/Profile'
 function App() {
   const [count, setCount] = useState(0)
 
@@ -15,6 +16,7 @@ function App() {
     {/* <User/> */}
     <Login/>
     <Square/>
+    <Profile/>
     </>
   )
 }
