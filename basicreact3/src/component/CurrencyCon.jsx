@@ -130,7 +130,7 @@ function CurrencyConverter() {
 
   return (
 
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-r from-blue-500 to-purple-600 p-5">
+    <div className="min-h-screen flex items-center justify-center from-blue-500 to-purple-600 p-5">
 
 
       <div className="bg-white rounded-3xl shadow-2xl p-8 w-full max-w-md">
@@ -213,20 +213,16 @@ function CurrencyConverter() {
 
 
 
-        <button
-
-          onClick={convertCurrency}
-
-          disabled={loading}
-
-          className="w-full mt-6 bg-blue-600 text-white py-3 rounded-xl hover:bg-blue-700 disabled:bg-gray-400"
-
-        >
-
-          {loading ? "Converting..." : "Convert Currency"}
-
-        </button>
-
+       <button
+  onClick={convertCurrency}
+  disabled={loading}
+  className="w-full mt-6 bg-blue-600 text-white py-3 rounded-xl hover:bg-blue-700 disabled:bg-gray-400"
+>
+  {loading 
+    ? "Converting..." 
+    : `Convert ${from.toUpperCase()} to ${to.toUpperCase()}`
+  }
+</button>
 
 
 
