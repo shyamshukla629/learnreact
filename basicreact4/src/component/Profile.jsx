@@ -10,7 +10,7 @@ function Profile() {
 export default function Gallery(){
     return(
         <>
-        <h1>this is hte profile of abhivyakt singh</h1>
+        <h1>this is the profile of abhivyakt singh</h1>
         <Profile/>
         <Profile/>
         <Profile/>

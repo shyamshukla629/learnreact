@@ -21,8 +21,8 @@ const App = () => {
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-gray-300 ">
-      <div className="w-full max-w-md rounded-xl bg-white p-6 shadow-lg">
-        <h1 className="mb-6 text-center text-3xl font-bold">
+      <div className="w-full max-w-md rounded-xl bg-gray-700 p-6 shadow-lg ">
+        <h1 className="mb-6 text-center text-3xl font-bold ">
           Name List
         </h1>
 
@@ -32,7 +32,7 @@ const App = () => {
             placeholder="Enter your name"
             value={name}
             onChange={(e) => setName(e.target.value)}
-            className="mb-4 w-full rounded-lg border border-gray-300 p-3 focus:border-blue-500 focus:outline-none"
+            className="mb-4 w-full rounded-lg border  bg-amber-400 p-3 focus:border-blue-500 focus:outline-none"
           />
 
           <button
@@ -46,15 +46,15 @@ const App = () => {
         {/* Display List */}
         {names.length > 0 && (
           <div className="mt-6">
-            <h2 className="mb-3 text-xl font-semibold">
+            <h2 className="mb-3 text-xl font-semibold  bg-orange-800">
               Submitted Names
             </h2>
 
-            <ul className="space-y-2">
+            <ul className="space-y-2  bg-green-400">
               {names.map((item, index) => (
                 <li
                   key={index}
-                  className="rounded-lg bg-blue-100 p-3"
+                  className="rounded-lg bg-blue-100 p-3 "
                 >
                   {index + 1}. {item}
                 </li>
